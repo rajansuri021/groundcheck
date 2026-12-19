@@ -1,0 +1,12 @@
+.venv/
+.deps/
+.models/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+.env*
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
