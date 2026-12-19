@@ -1,4 +1,5 @@
 import unittest
+from pathlib import Path
 
 import numpy as np
 from streamlit.testing.v1 import AppTest
@@ -7,7 +8,8 @@ from checker import check
 
 class AppTests(unittest.TestCase):
     def test_review_updates(self):
-        app = AppTest.from_file("app.py").run(timeout=20)
+        app_path = Path(__file__).resolve().parents[1] / "app.py"
+        app = AppTest.from_file(str(app_path)).run(timeout=20)
         self.assertFalse(app.exception)
         self.assertEqual(app.metric[0].value, "33.3%")
         app.selectbox[0].select("Supported").run()

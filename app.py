@@ -32,7 +32,7 @@ st.title("GroundCheck")
 st.write("Check each claim in an AI answer against your policy.")
 examples, reset = st.columns([4, 1], vertical_alignment="bottom")
 examples.selectbox("Load an example", list(EXAMPLES), key="example", on_change=load_example)
-reset.button("Reset example", on_click=load_example, use_container_width=True)
+reset.button("Reset example", on_click=load_example, width="stretch")
 if "policy" not in st.session_state:
     load_example()
 

@@ -79,5 +79,5 @@ With more time I would evaluate a natural language inference model on a labeled 
 ## Publish and deploy
 
 1. Push this folder as the root of a public GitHub repository. Review the files before publishing. The ignore file excludes local environments, logs and Streamlit secrets.
-2. In [Streamlit Community Cloud](https://share.streamlit.io/), create an app from that repository, select the `main` branch and `app.py`, and choose Python 3.13.
+2. In [Streamlit Community Cloud](https://share.streamlit.io/), create an app from that repository, select the `main` branch and `app.py`, and choose Python 3.13 or 3.14.
 3. Deploy, then open the public URL in a signed-out window and verify the Mixed example shows 33.3%. No secrets or additional services are needed.
